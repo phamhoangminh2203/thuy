@@ -1,0 +1,5 @@
+{
+  "name": "PawClinic - Hệ thống quản lý hồ sơ & lịch khám thú y",
+  "description": "Ứng dụng quản lý bệnh án điện tử thú y chuyên nghiệp với đầy đủ tính năng lâm sàng, xét nghiệm, chẩn đoán, điều trị và dashboard admin.",
+  "requestFramePermissions": []
+}

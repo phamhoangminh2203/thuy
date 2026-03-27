@@ -1,0 +1,44 @@
+@import "tailwindcss";
+
+@theme {
+  --color-sage-primary: #2D7D6F;
+  --color-sage-bg-main: #FFFFFF;
+  --color-sage-bg-sub: #F7F8F9;
+  --color-sage-border: #E2E5E8;
+  --color-sage-text-main: #1A2332;
+  --color-sage-text-sub: #8C9BAB;
+  --color-sage-chip-inactive-border: #CBD2D9;
+  --color-sage-chip-inactive-text: #4A5568;
+  --color-sage-step-inactive-bg: #F0F2F5;
+}
+
+@layer base {
+  body {
+    @apply bg-sage-bg-main text-sage-text-main antialiased;
+    font-family: 'Inter', system-ui, -apple-system, sans-serif;
+  }
+}
+
+.input-field {
+  @apply bg-sage-bg-main border border-sage-border rounded-[6px] px-[14px] py-[10px] outline-none focus:ring-2 focus:ring-sage-primary/20 focus:border-sage-primary transition-all text-sm text-sage-text-main placeholder:text-sage-text-sub;
+}
+
+.section-card {
+  @apply bg-sage-bg-sub p-6 rounded-xl border border-sage-border shadow-sm;
+}
+
+.chip-inactive {
+  @apply bg-sage-bg-main border border-sage-chip-inactive-border text-sage-chip-inactive-text px-3 py-1.5 text-xs rounded-full hover:bg-sage-bg-sub transition-all;
+}
+
+.chip-active {
+  @apply bg-sage-primary text-white border border-sage-primary px-3 py-1.5 text-xs rounded-full font-medium transition-all shadow-sm;
+}
+
+.step-indicator-active {
+  @apply bg-sage-primary text-white w-8 h-8 rounded-full flex items-center justify-center text-xs font-bold shadow-sm;
+}
+
+.step-indicator-inactive {
+  @apply bg-sage-step-inactive-bg text-sage-text-sub w-8 h-8 rounded-full flex items-center justify-center text-xs font-bold;
+}
